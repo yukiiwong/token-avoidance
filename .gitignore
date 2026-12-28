@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# data, checkpoints and results stay outside the repository
+*.npz
+*.pt
+*.ckpt
+*.csv
+*.jsonl
+/*.json
+/inD/
